@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I'm Abderemane! 👋
 
-<!--
-**AbderemaneChehaAli/AbderemaneChehaAli** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Welcome to my GitHub profile. I am a tech enthusiast focusing on electronics, embedded systems, and networking.
 
-Here are some ideas to get you started:
+## 🚀 About Me
+* 🎓 High school student passionate about electrical engineering.
+* 🎯 Career Goal: To become an Electrical Engineer.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 💻 Skills & Learning Focus
+* **Programming:** C++ (Intensive self-study)
+* **Networking:** Cisco NetAcad (Network Technician & Cybersecurity)
+* **Tools & Software:** Cisco Packet Tracer, Solidworks, GitHub
+
+## 🛠️ Project Goals
+* Developing and securing network topologies.
+* Programming microcontrollers using C++.
+* Designing 3D enclosures for electronic boards.
